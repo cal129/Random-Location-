@@ -30,4 +30,16 @@ const destinations = [
     "Seoul, South Korea",
     "Buenos Aires, Argentina",
     "Havana, Cuba",
+    "Luton, UK",
+    "Kyoto, Japan",
+    "Auckland, New Zealand",
 ];
+
+function getRandomDestination() {
+    const randomIndex = Math.floor(Math.random() * destinations.length);
+    return destinations[randomIndex];
+}
+
+function showDestination() {
+    document.getElementById("result").innerText = getRandomDestination();
+}
