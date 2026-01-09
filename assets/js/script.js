@@ -1,39 +1,33 @@
-// Main JavaScript File
-
-// Wait for DOM to be fully loaded
-document.addEventListener('DOMContentLoaded', function() {
-    console.log('Page loaded successfully!');
-    
-    // Initialize your application
-    init();
-});
-
-// Initialize function
-function init() {
-    console.log('Application initialized');
-    
-    // Add your initialization code here
-    setupEventListeners();
-}
-
-// Setup event listeners
-function setupEventListeners() {
-    // Add your event listeners here
-    
-    // Example: Log clicks on the header
-    const header = document.querySelector('header');
-    if (header) {
-        header.addEventListener('click', function() {
-            console.log('Header clicked!');
-        });
-    }
-}
-
-// Utility functions
-function $(selector) {
-    return document.querySelector(selector);
-}
-
-function $$(selector) {
-    return document.querySelectorAll(selector);
-}
+const destinations = [
+    "Paris, France",
+    "Tokyo, Japan",
+    "New York City, USA",
+    "Sydney, Australia",
+    "Rome, Italy",
+    "Cape Town, South Africa",
+    "Rio de Janeiro, Brazil",
+    "Barcelona, Spain",
+    "Bangkok, Thailand",
+    "Dubai, UAE",
+    "Newquay, UK",
+    "Nara, Japan",
+    "Vancouver, Canada",
+    "Marrakech, Morocco",
+    "Lisbon, Portugal",
+    "Amsterdam, Netherlands",
+    "Cairo, Egypt",
+    "Istanbul, Turkey",
+    "Santorini, Greece",
+    "Reykjavik, Iceland",
+    "Siargao Island, Philippines",
+    "Queenstown, New Zealand",
+    "Prague, Czech Republic",
+    "Budapest, Hungary",
+    "Edinburgh, Scotland",
+    "Hiroshima, Japan",
+    "Zanzibar, Tanzania",
+    "Krakow, Poland",
+    "Seoul, South Korea",
+    "Buenos Aires, Argentina",
+    "Havana, Cuba",
+];
