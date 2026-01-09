@@ -33,6 +33,34 @@ const destinations = [
     "Luton, UK",
     "Kyoto, Japan",
     "Auckland, New Zealand",
+    "Bali, Indonesia",
+    "Phuket, Thailand",
+    "Hanoi, Vietnam",
+    "Ho Chi Minh City, Vietnam",
+    "Siem Reap, Cambodia",
+    "Angkor Wat, Cambodia",
+    "Manila, Philippines",
+    "Boracay, Philippines",
+    "Melbourne, Australia",
+    "Brisbane, Australia",
+    "Cairns, Australia",
+    "Great Barrier Reef, Australia",
+    "Christchurch, New Zealand",
+    "Wellington, New Zealand",
+    "Rotorua, New Zealand",
+    "Goa, India",
+    "Mumbai, India",
+    "Jaipur, India",
+    "Chiang Mai, Thailand",
+    "Okinawa, Japan",
+    "Osaka, Japan",
+    "Nagasaki, Japan",
+    "Milan, Italy",
+    "Venice, Italy",
+    "Florence, Italy",
+    "Colombo, Sri Lanka",
+    "Kandy, Sri Lanka",
+    "Galle, Sri Lanka",
 ];
 
 function getRandomDestination() {
@@ -43,3 +71,7 @@ function getRandomDestination() {
 function showDestination() {
     document.getElementById("result").innerText = getRandomDestination();
 }
+
+document
+    .getElementById("random-btn")
+    .addEventListener("click", showDestination);
