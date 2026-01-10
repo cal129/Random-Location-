@@ -1,24 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Random Location</title>
+    <title>Random Destination Generator</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
     <header>
-        <h1>Welcome to Random Location</h1>
+        <h1>Random Destination Generator</h1>
+        <p class="tagline">Spin the globe and get weather-ready.</p>
     </header>
 
     <main>
-        <section>
+        <section class="card">
             <h2>Where should you travel next?</h2>
-            <p id="result"></p>
-            <label for="random-btn">Click the button:</label>
-            <button id="random-btn">Random</button>
+            <p class="hint">Click to reveal a destination and live weather.</p>
+            <div class="actions">
+                <button id="generateBtn">Find Out!</button>
+            </div>
+            <p id="location"></p>
+            <p id="weather"></p>
         </section>
     </main>
 

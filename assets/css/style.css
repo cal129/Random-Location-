@@ -13,8 +13,8 @@ body {
 body {
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-    color: #333;
-    background-color: #f4f4f4;
+    color: #1f2a44;
+    background: linear-gradient(135deg, #e8f0ff 0%, #f8fbff 40%, #eef5ff 100%);
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -22,48 +22,104 @@ body {
 
 /* Header Styles */
 header {
-    background-color: #2c3e50;
-    color: #fff;
     text-align: center;
-    padding: 2rem 0;
+    padding: 2.5rem 1rem 1.25rem;
 }
 
 header h1 {
-    font-size: 2.5rem;
+    font-size: 2.4rem;
+    color: #14213d;
+}
+
+.tagline {
+    margin-top: 0.35rem;
+    color: #556;
 }
 
 /* Main Content Styles */
 main {
     flex: 1;
-    max-width: 1200px;
+    max-width: 900px;
     width: 100%;
-    margin: 2rem auto;
-    padding: 0 2rem;
+    margin: 0 auto;
+    padding: 0 1.5rem 2.5rem;
 }
 
-section {
+.card {
     background-color: #fff;
     padding: 2rem;
-    margin-bottom: 2rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
+    border: 1px solid #e8eef7;
 }
 
-section h2 {
-    color: #2c3e50;
+.card h2 {
+    color: #1f2a44;
+    margin-bottom: 0.35rem;
+}
+
+.card .hint {
+    color: #5c667a;
+    margin-bottom: 1.5rem;
+}
+
+.actions {
     margin-bottom: 1rem;
 }
 
-section p {
-    font-size: 1.1rem;
+#result {
+    margin-top: 1rem;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #14213d;
+    white-space: pre-line;
+}
+
+#result {
+    margin-top: 1rem;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+#location {
+    padding-bottom: 10px;
+}
+
+/* Button Styles */
+button {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 0.85rem 2.4rem;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.25);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 40px rgba(37, 99, 235, 0.3);
+    filter: brightness(1.03);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.25);
+}
+
+button:focus {
+    outline: 2px solid #1d4ed8;
+    outline-offset: 3px;
 }
 
 /* Footer Styles */
 footer {
-    background-color: #34495e;
-    color: #fff;
+    color: #5c667a;
     text-align: center;
-    padding: 1.5rem 0;
+    padding: 1.5rem 0 2rem;
     margin-top: auto;
 }
 
@@ -74,10 +130,10 @@ footer {
     }
 
     main {
-        padding: 0 1rem;
+        padding: 0 1rem 2rem;
     }
 
-    section {
-        padding: 1.5rem;
+    .card {
+        padding: 1.6rem;
     }
 }
