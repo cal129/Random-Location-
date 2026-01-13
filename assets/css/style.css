@@ -1,3 +1,16 @@
+:root {
+    --bg-1: #fffce8;
+    --bg-2: #96d4d6;
+    --bg-3: #bab56a;
+    --card: #ffffff;
+    --text: #1b2540;
+    --muted: #5c667a;
+    --accent: #2563eb;
+    --accent-2: #1d4ed8;
+    --border: #e6ecf7;
+    --shadow: 0 14px 45px rgba(17, 40, 80, 0.12);
+}
+
 /* Reset and Base Styles */
 * {
     margin: 0;
@@ -11,10 +24,25 @@ body {
 }
 
 body {
-    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
-    color: #1f2a44;
-    background: linear-gradient(135deg, #e8f0ff 0%, #f8fbff 40%, #eef5ff 100%);
+    font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: var(--text);
+    background: radial-gradient(
+            circle at 20% 20%,
+            rgba(235, 172, 37, 0.5),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 80% 0%,
+            rgba(216, 29, 29, 0.5),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            var(--bg-1) 0%,
+            var(--bg-2) 45%,
+            var(--bg-3) 100%
+        );
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -23,101 +51,100 @@ body {
 /* Header Styles */
 header {
     text-align: center;
-    padding: 2.5rem 1rem 1.25rem;
+    padding: 2.8rem 1rem 1.35rem;
 }
 
 header h1 {
-    font-size: 2.4rem;
-    color: #14213d;
+    font-size: 2.5rem;
+    color: var(--text);
+    letter-spacing: -0.01em;
 }
 
 .tagline {
-    margin-top: 0.35rem;
-    color: #556;
+    margin-top: 0.4rem;
+    color: var(--muted);
+    font-weight: 500;
 }
 
 /* Main Content Styles */
 main {
     flex: 1;
-    max-width: 900px;
+    max-width: 860px;
     width: 100%;
     margin: 0 auto;
-    padding: 0 1.5rem 2.5rem;
+    padding: 0 1.5rem 2.8rem;
 }
 
 .card {
-    background-color: #fff;
-    padding: 2rem;
-    border-radius: 14px;
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
-    border: 1px solid #e8eef7;
+    background-color: var(--card);
+    padding: 2.1rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(4px);
 }
 
 .card h2 {
-    color: #1f2a44;
-    margin-bottom: 0.35rem;
+    color: var(--text);
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.01em;
 }
 
 .card .hint {
-    color: #5c667a;
-    margin-bottom: 1.5rem;
+    color: var(--muted);
+    margin-bottom: 1.8rem;
 }
 
 .actions {
-    margin-bottom: 1rem;
-}
-
-#result {
-    margin-top: 1rem;
-    font-weight: 700;
-    font-size: 1.2rem;
-    color: #14213d;
-    white-space: pre-line;
-}
-
-#result {
-    margin-top: 1rem;
-    font-weight: bold;
-    font-size: 1.2rem;
+    margin-bottom: 1.4rem;
 }
 
 #location {
-    padding-bottom: 10px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 0.3rem;
+}
+
+#weather {
+    font-size: 1rem;
+    color: var(--muted);
+    white-space: pre-line;
 }
 
 /* Button Styles */
 button {
-    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
     color: white;
     font-size: 1.05rem;
     font-weight: 700;
-    padding: 0.85rem 2.4rem;
+    padding: 0.9rem 2.6rem;
     border: none;
     border-radius: 999px;
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
-    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.25);
+    box-shadow: 0 12px 32px rgba(37, 99, 235, 0.25);
 }
 
 button:hover {
     transform: translateY(-2px);
-    box-shadow: 0 16px 40px rgba(37, 99, 235, 0.3);
-    filter: brightness(1.03);
+    box-shadow: 0 18px 42px rgba(37, 99, 235, 0.35);
+    filter: brightness(1.04);
 }
 
 button:active {
     transform: translateY(0);
-    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.25);
+    box-shadow: 0 12px 28px rgba(37, 99, 235, 0.22);
 }
 
 button:focus {
-    outline: 2px solid #1d4ed8;
+    outline: 2px solid var(--accent-2);
     outline-offset: 3px;
 }
 
 /* Footer Styles */
 footer {
-    color: #5c667a;
+    color: var(--muted);
     text-align: center;
     padding: 1.5rem 0 2rem;
     margin-top: auto;
@@ -126,14 +153,14 @@ footer {
 /* Responsive Design */
 @media (max-width: 768px) {
     header h1 {
-        font-size: 2rem;
+        font-size: 2.1rem;
     }
 
     main {
-        padding: 0 1rem 2rem;
+        padding: 0 1rem 2.2rem;
     }
 
     .card {
-        padding: 1.6rem;
+        padding: 1.7rem;
     }
 }
